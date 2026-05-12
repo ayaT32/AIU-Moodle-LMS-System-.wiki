@@ -1,4 +1,4 @@
-# Requirement Specification 
+[text](url)# Requirement Specification 
 ## Functional Requirement 
 FR01: The system shall allow students, lecturers, and administration to login using their university email.
 FR02: The system shall allow students to browse their courses.
@@ -16,3 +16,5 @@ NFR02: The system shall respond to user actions within 3 seconds.
 NFR03: The system shall handle at least 200 concurrent users.
 NFR04: The system shall be easy to use with a user-friendly interface.
 NFR05: The system shall perform daily backups to ensure data restoration in case of failure.
+
+[[System Overview]]
